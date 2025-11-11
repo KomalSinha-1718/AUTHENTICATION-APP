@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Fullstack Auth Demo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; max-width: 800px; margin: auto; }
+    input { padding: 8px; margin: 6px 0; width: 100%; box-sizing: border-box; }
+    button { padding: 10px 14px; margin-top: 8px; }
+    .card { border: 1px solid #ddd; padding: 12px; border-radius: 6px; margin-bottom: 12px; }
+    pre { background: #f7f7f7; padding: 8px; }
+  </style>
+</head>
+<body>
+  <h1>Fullstack Auth Demo</h1>
+
+  <div class="card">
+    <h3>Register</h3>
+    <input id="reg-name" placeholder="Name (optional)" />
+    <input id="reg-email" placeholder="Email" />
+    <input id="reg-password" type="password" placeholder="Password" />
+    <button id="btn-register">Register</button>
+    <div id="reg-result"></div>
+  </div>
+
+  <div class="card">
+    <h3>Login</h3>
+    <input id="login-email" placeholder="Email" />
+    <input id="login-password" type="password" placeholder="Password" />
+    <button id="btn-login">Login</button>
+    <div id="login-result"></div>
+  </div>
+
+  <div class="card">
+    <h3>Profile (protected)</h3>
+    <button id="btn-profile">Get profile</button>
+    <div id="profile-result"></div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
